@@ -1,5 +1,5 @@
 {
-  "version": "0.9.34",
-  "url": "https://github.com/smile222312-gif/BearROHelper/releases/download/v0.9.34/BearROHelperV2.zip",
-  "notes": "更新大熊很帥，更新開箱首次使用自動校正"
+    "version":  "0.9.35",
+    "url":  "https://github.com/smile222312-gif/BearROHelper/releases/download/v0.9.35/BearROHelperV2.zip",
+    "notes":  "馬的搞死人  開箱新增「開箱後馬上按 XX 關背包」開關，關閉可不關背包直接開下一輪；開箱速度優化、獎勵點擊加速；掛機鎖定改善，不易誤判一直飛；料理找食材加速；多開模擬器也可開箱。"
 }
